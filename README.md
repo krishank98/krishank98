@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @krishank98.
 - 👀 I’m interested in cloud , devops , linux and almost everything related.
-- 🌱 I’m currently learning top tools in devops process.
+- 🌱 I’m currently working on top tools in devops process.
 - 💞️ I’m looking to collaborate on devops 
 - 📫 How to reach me send me a pull request.
 
